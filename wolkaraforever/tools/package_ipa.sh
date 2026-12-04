@@ -26,3 +26,5 @@ case "${1-}" in
 esac
 cd build/platform
 exec tools/package_ipa.sh "$@"
+cp "${IPA_PATH}" "${GITHUB_WORKSPACE}/"
+export TOLKARA_SYSTEM_ROOTS=YES
